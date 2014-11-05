@@ -1,13 +1,13 @@
 This page discusses the subsystems of NASIS
 
 ## Client
-TBC
+TBC  
 Include Fritzing Diagram of Setup
 
 ## Launcher
-TBC
+TBC  
 Include Fritzing Diagram of Setup
 
 ## Rocket
-TBC
+TBC  
 Include Fritzing Diagram of Setup
