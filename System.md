@@ -2,7 +2,7 @@ This page discusses the subsystems of NASIS
 
 ## Hub
 __Hardware:__ [Raspberry Pi B](http://www.raspberrypi.org/)  
-__Environment__[Rasbian](http://www.raspbian.org/)  
+__Environment:__ [Rasbian](http://www.raspbian.org/)  
 __Language:__ [Python 2.7.x](https://docs.python.org/2.7/)  
 __External Libraries:__ [XBee](https://pypi.python.org/pypi/XBee)
 
