@@ -1,7 +1,13 @@
 The page discusses inter-system and intra-system communication.
 
-## Command Center with the Hub
+## Intra-System Communication
+### Command Center <---> NASIS (Gateway)
 TBC
 
-## Hub with the Launcher and Rocket
+## Inter-System Communication
+### Node (Hub) <---> Gateway
+TBC
+### Hub <---> Launcher
+TBC
+### Hub <---> Rocket
 TBC
