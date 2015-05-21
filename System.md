@@ -4,7 +4,7 @@ This page discusses the subsystems of NASIS
 <img src="https://docs.google.com/drawings/d/1ROCEGRsXUFkZHo3NuNYzLlEFs_zQZ6T8NpmIuPm-0XQ/pub?w=673&amp;h=461">
 
 ## Gateway
-__Language:__ [Python 2.7.x](https://docs.python.org/2.7/) with [Flask 0.10.1](http://flask.pocoo.org/)
+__Language:__ [Python 2.7.x](https://docs.python.org/2.7/) with [Flask 0.10.x](http://flask.pocoo.org/)
 
 ## Hub
 __Hardware:__ [Raspberry Pi B](http://www.raspberrypi.org/)  
